@@ -127,11 +127,11 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
-        // Check if Pallavi Gupta and Ujjawal Gupta
+        // Check if names contain Pallavi and Ujjawal
         const n1 = name1.toLowerCase().trim();
         const n2 = name2.toLowerCase().trim();
-        const isPallavi = (n1 === 'pallavi gupta' || n2 === 'pallavi gupta');
-        const isUjjawal = (n1 === 'ujjawal gupta' || n2 === 'ujjawal gupta');
+        const isPallavi = (n1.includes('pallavi') || n2.includes('pallavi'));
+        const isUjjawal = (n1.includes('ujjawal') || n2.includes('ujjawal'));
 
         let matchPercentage = 0;
         let matchText = "";

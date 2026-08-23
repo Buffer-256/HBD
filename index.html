@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating hearts container -->
+    <div id="hearts-container"></div>
+
+    <!-- Prologue -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="romantic-title">"Every love story is beautiful, but ours is my favorite."</h1>
+            <p>Please turn on your sound</p>
+            <button id="begin-btn">Tap to Open My Heart</button>
+        </div>
+    </div>
+    
+    <audio id="bg-audio" loop>
+        <source src="background-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="story-container" class="hidden">
+        
+        <!-- Chapter 1: Bento Grid -->
+        <section id="chapter-one" class="bento-section">
+            <div class="bento-header scroll-anim">
+                <h1 class="romantic-title">Happy Birthday</h1>
+                <p>To the woman who holds my heart.</p>
+                <p class="quote">"I look at you and see the rest of my life in front of my eyes."</p>
+            </div>
+            
+            <div class="bento-grid scroll-anim">
+                <!-- Large box (Shuffling) -->
+                <div class="bento-box large shuffle-box">
+                    <img class="bento-img active" src="selected/SoloPic/photo_2026-06-03 01.00.38.jpeg" alt="Her">
+                    <img class="bento-img" src="selected/SoloPic/photo_2026-08-23 12.22.10.jpeg" alt="Her">
+                </div>
+                
+                <!-- Small Box 1 -->
+                <div class="bento-box small">
+                    <img class="bento-img active" src="selected/SoloPic/photo_2026-06-03 01.24.44.jpeg" alt="Her">
+                </div>
+                
+                <!-- Tall Box -->
+                <div class="bento-box tall shuffle-box">
+                    <img class="bento-img active" src="selected/SoloPic/photo_2026-06-03 01.32.55.jpeg" alt="Her">
+                    <img class="bento-img" src="selected/SoloPic/photo_2026-08-23 12.21.58.jpeg" alt="Her">
+                </div>
+
+                <!-- Small Box 2 -->
+                <div class="bento-box small shuffle-box">
+                    <img class="bento-img active" src="selected/SoloPic/photo_2026-08-23 12.21.45.jpeg" alt="Her">
+                    <img class="bento-img" src="selected/SoloPic/photo_2026-08-23 12.31.19.jpeg" alt="Her">
+                </div>
+            </div>
+            <div class="scroll-down">Scroll Down ↓</div>
+        </section>
+
+        <!-- Chapter 2: The Journey -->
+        <section id="chapter-two" class="timeline-section">
+            <div class="chapter-header scroll-anim">
+                <h2>Our 7 Year Journey</h2>
+                <p class="date">Since December 15, 2019</p>
+                <p class="subtitle">7 years of laughing, crying, growing, and loving.</p>
+            </div>
+            
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+                
+                <div class="timeline-block left scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2021.jpg" alt="Us">
+                    </div>
+                </div>
+                
+                <div class="timeline-block right scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2021_01.jpg" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block text-block scroll-anim">
+                    <div class="glass-note">
+                        <div class="pulsing-heart">❤️</div>
+                        <p>"In a sea of people, my eyes will always search for you."</p>
+                    </div>
+                </div>
+
+                <div class="timeline-block left scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2021_02.jpg" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block right scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2021_03.jpg" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block text-block scroll-anim">
+                    <div class="glass-note">
+                        <div class="pulsing-heart">❤️</div>
+                        <p>Through every up and down, my hand will always be in yours. Because every moment is worth it with you by my side.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-block left scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2021_04.png" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block right scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2024.JPG" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block left scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2026.JPG" alt="Us">
+                    </div>
+                </div>
+
+                <div class="timeline-block right scroll-anim">
+                    <div class="timeline-photo">
+                        <img src="selected/CouplePic/2026_02.JPG" alt="Us">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapter 3: The Promise -->
+        <section id="chapter-three" class="fullscreen-section ending-section">
+            <div class="glass-card scroll-anim ending-card">
+                <h2>To My Future Wife</h2>
+                <p class="quote">"You are my today and all of my tomorrows."</p>
+                <p>On your special day, I just want you to know how deeply I love you. You aren't just my girlfriend, you are my best friend and my safe place. I can't wait to spend the rest of my birthdays and every single day with you.</p>
+                <p class="signature">Forever Yours,</p>
+                <p class="name">Me ❤️</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Secret Love Calculator -->
+    <button id="love-calc-btn" class="hidden-btn">
+        <span>❤️ Calculator</span>
+    </button>
+
+    <div id="love-calc-modal" class="modal-overlay hidden">
+        <div class="glass-card modal-content">
+            <button id="close-modal-btn">×</button>
+            <div id="calc-step-1">
+                <h2 class="romantic-title">Love Calculator</h2>
+                <p>Curious about your destiny? Enter two names below!</p>
+                <input type="text" id="name1" placeholder="Your Name" autocomplete="off">
+                <input type="text" id="name2" placeholder="Partner's Name" autocomplete="off">
+                <button id="calculate-btn">Calculate Match</button>
+            </div>
+            
+            <div id="calc-step-2" class="hidden">
+                <h2 class="romantic-title pulse-text">Calculating Destiny...</h2>
+                <div class="loader">❤️</div>
+            </div>
+
+            <div id="calc-step-3" class="hidden">
+                <h2 class="romantic-title">100% Perfect Match!</h2>
+                <p>You two are meant to be together forever! ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
